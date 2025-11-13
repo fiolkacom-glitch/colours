@@ -1,0 +1,138 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 10px;
+    padding: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.main-title {
+    color: red;
+    text-align: center;
+}
+
+.nav-list {
+    list-style-type: square;
+    padding-left: 30px;
+}
+
+.link {
+    color: green;
+}
+
+.special-link {
+    color: blue;
+}
+
+.nav-list li:nth-child(3) a{
+    color: rgb(255, 196, 0);
+}
+
+.content {
+    margin-bottom: 20px;
+}
+
+article{
+    margin-bottom: 15px;
+    padding-left: 10px;
+}
+
+.post {
+    border-radius: 5px;
+}
+
+#first-post h2 {
+    color: rgb(255, 145, 0);
+}
+
+#first-post p {
+    color: rgb(255, 145, 0);
+}
+
+.post h2{
+    color: blueviolet;
+}
+
+.post p {
+    color:blueviolet
+}
+
+.sidebar{
+    border-radius: 5px;
+    margin-bottom: 20px;
+    padding-left: 10px;
+}
+
+.widget h3{
+    color: palevioletred;
+}
+
+.color-list{
+    padding-left: 30px;
+}
+
+.color-list li:nth-child(1) {
+    color: rgb(138, 137, 137);
+}
+
+.color-list li:nth-child(2) {
+    color: rgb(86, 16, 16);
+}
+
+.color-list li:nth-child(3) {
+    color: black;
+}
+
+.important-widget h3{
+color:darkred;
+}
+
+.note{
+    color:darkred;
+}
+
+footer{
+    border-radius: 5px;
+}
+
+.form {
+    background-color: #f0f0f0;
+    border-radius: 5px;
+    padding: 15px;
+    padding-left: 10px;
+}
+
+.submit-btn {
+    background-color: #333;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+#name {
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    margin: 0 10px;
+}
+
+input[placeholder="Белый"] {
+    background-color: white;
+}
+
+button[type="submit"] {
+    font-weight: bold;
+}
+
+.submit-btn:hover {
+    background-color: #555;
+}
+
+h2+p {
+    margin-top: 10px;
+    line-height: 1.5;
+}
